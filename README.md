@@ -2,7 +2,7 @@
 ### A Tamil instruction dataset and assistant that explains government schemes to Tamil Nadu farmers
 
 **Adaption Dataset Challenge entry** · Built with Adaption Adaptive Data, Blueprint, custom evals and hosted inference
-**Team:** _TODO: your name_ (solo)
+**Team:** Vedanth M S ([vedanth1101-source](https://github.com/vedanth1101-source)) (solo)
 **Demo video:** _TODO: YouTube link_
 
 ---
