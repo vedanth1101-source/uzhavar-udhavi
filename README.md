@@ -82,7 +82,7 @@ All numbers below come from files in `results/`.
 | Plain model (same `gemma-4-31b-it`, no dataset) | 6.79 | — |
 | **Uzhavar Udhavi** (retrieval over our dataset + fact sheet + Blueprint) | **8.82** | **wins 33 / 38 (86.8%)** |
 
-**Native-speaker check:** _TODO: N of 30 randomly sampled Tamil questions judged natural and faithful by a native Tamil speaker; corrections listed in `results/review_questions.csv`._
+**Native-speaker check:** a native Tamil speaker reviewed 30 randomly sampled questions against their original call notes, checking that each kept the same meaning, read as natural spoken Tamil, kept the details (scheme, crop, installment, problem) and contained nothing private. **All 30 passed; no corrections were needed** (`results/review_questions.csv`).
 
 ## 4. Decisions, results and limits
 
