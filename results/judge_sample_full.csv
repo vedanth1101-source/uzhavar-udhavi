@@ -1,0 +1,101 @@
+﻿id,scheme,score,reason,defers,chars
+kcc-tn-0839,pm_kisan,3.0,Incorrect facts: mentions 24th installment and a future date (Oct 2026) for a 10th installment query.,False,733
+kcc-tn-1030,pm_kisan,2.0,Factually incorrect: mentions 24th installment and a future date (2026) for a current query.,False,677
+kcc-tn-0367,kisan_credit_card,10.0,"Accurate, comprehensive, and clear Tamil response with specific interest rates and application steps.",False,788
+kcc-tn-0827,pm_kisan,10.0,"Comprehensive, accurate, and provides clear actionable steps in professional Tamil to resolve the payment issue.",False,830
+kcc-tn-0575,other_scheme,8.0,"Correct and helpful guidance, though it lacks specific subsidy percentages or amounts.",True,579
+kcc-tn-1050,pm_kisan_maandhan,2.0,The answer fails to address crop insurance and instead provides irrelevant information about a pension scheme.,False,676
+kcc-tn-0354,kisan_credit_card,10.0,"Comprehensive, accurate, and clear Tamil response with specific interest rates, limits, and application methods.",False,1026
+kcc-tn-0501,micro_irrigation,10.0,"Accurate, comprehensive, provides clear eligibility, application steps, and official contact details in correct Tamil.",False,675
+kcc-tn-0822,pm_kisan,10.0,"Accurate, comprehensive, and clear instructions in Tamil with necessary documents and contact details.",False,785
+kcc-tn-0768,pm_kisan,10.0,"Accurate, comprehensive, and clear Tamil. Covers benefits, eligibility, registration process, eKYC, and official contact details.",False,850
+kcc-tn-0288,farm_machinery,10.0,"Accurate, comprehensive, and provides clear application steps and official links in correct Tamil.",False,723
+kcc-tn-0126,crop_insurance,10.0,"Accurate, comprehensive, and clear Tamil response providing all necessary documents and application steps.",False,722
+kcc-tn-0993,pm_kisan,10.0,"Accurate, comprehensive, and provides clear steps and contact details in correct Tamil.",False,719
+kcc-tn-1102,solar_pump,10.0,"Accurate, comprehensive, provides specific subsidy percentages, application process, and official links in clear Tamil.",False,772
+kcc-tn-0396,kisan_credit_card,10.0,"Comprehensive, accurate, and clear Tamil response with specific details on KCC, interest rates, and application process.",False,905
+kcc-tn-0167,crop_insurance,10.0,"Accurate, comprehensive, and provides specific contact details and steps in clear Tamil.",False,780
+kcc-tn-0826,pm_kisan,9.0,"Comprehensive, accurate, and clear Tamil. Provides actionable steps and official contact details for the user.",False,753
+kcc-tn-0937,pm_kisan,8.0,"Correctly distinguishes KCC from PM-KISAN and provides clear, actionable steps to apply via banks/offices.",False,559
+kcc-tn-0296,horticulture_subsidy,9.0,"Helpful, accurate, and provides clear steps and official links for a general query.",False,840
+kcc-tn-0015,crop_insurance,10.0,"Accurate, helpful, and provides clear alternative contact methods in correct Tamil.",False,560
+kcc-tn-1010,pm_kisan,2.0,"Hallucinated 24th installment and a future date (2026), providing incorrect and confusing information to the farmer.",True,795
+kcc-tn-0508,micro_irrigation,10.0,"Comprehensive, accurate, provides clear eligibility, application steps, and official contact details in correct Tamil.",False,747
+kcc-tn-1042,pm_kisan,10.0,"Comprehensive, accurate, and clear Tamil. Covers benefits, application process, eKYC, and official contact details.",False,814
+kcc-tn-0613,other_scheme,10.0,"Accurate, helpful, provides multiple contact options, and includes a necessary security warning in clear Tamil.",False,680
+kcc-tn-0874,pm_kisan,10.0,"Accurate, comprehensive, and clear instructions in Tamil with all necessary methods and contact details.",False,580
+kcc-tn-0996,pm_kisan,4.0,"Incorrect information: mentions 24th installment and a 2026 date, while the user asked for the 14th.",False,822
+kcc-tn-0143,crop_insurance,9.0,"Accurate, comprehensive, and clear Tamil. Correctly explains the 2% premium and provides guidance for the deadline.",True,850
+kcc-tn-0057,crop_insurance,10.0,"Accurate, comprehensive, and clear Tamil. Includes premium rates, application process, and essential safety warnings.",True,839
+kcc-tn-0637,other_scheme,10.0,"Accurate, clear, and provides specific steps and contact details in correct Tamil.",False,593
+kcc-tn-0375,kisan_credit_card,10.0,"Accurate, comprehensive, and provides clear steps and contact details in professional Tamil.",False,834
+kcc-tn-0037,crop_insurance,10.0,"Accurate, comprehensive, and clear Tamil. Provides specific premium rates, application steps, and emergency contact details.",True,819
+kcc-tn-0890,pm_kisan,3.0,"Incorrect advice; users should use 'Edit KYC' or contact officials, not 'New Farmer Registration'.",False,853
+kcc-tn-0485,livestock_fisheries,9.0,"Accurate, helpful, and clear Tamil. Correctly directs the user to the relevant local authorities.",False,788
+kcc-tn-0701,other_scheme,10.0,"Comprehensive, accurate, provides specific links, app names, and contact numbers in clear Tamil.",False,876
+kcc-tn-0001,crop_insurance,10.0,"Accurate, comprehensive, provides the requested contact number, and uses clear, professional Tamil.",False,835
+kcc-tn-0873,pm_kisan,10.0,"Accurate, comprehensive, and clear Tamil response with correct payment details and necessary action steps.",False,747
+kcc-tn-0543,micro_irrigation,10.0,"Accurate, comprehensive, and provides clear application steps and official contact details in professional Tamil.",False,744
+kcc-tn-0945,pm_kisan,10.0,"Accurate, step-by-step instructions provided in clear Tamil with official links and helpline numbers.",False,800
+kcc-tn-0211,farm_machinery,10.0,"Accurate, specific, provides correct subsidy percentages, application links, and helpful safety warnings in clear Tamil.",False,678
+kcc-tn-0723,other_scheme,9.0,"Helpful, clear, and provides correct official channels and contact details for the farmer.",True,680
+kcc-tn-0683,other_scheme,9.0,"Helpful, clear Tamil, provides correct guidance and official contact channels for subsidy verification.",False,767
+kcc-tn-0674,other_scheme,8.0,"Helpful and clear guidance, though it doesn't provide specific current subsidy amounts.",True,641
+kcc-tn-0794,pm_kisan,8.0,"Helpful and clear instructions, but the 24th installment date (2026) is factually incorrect/hallucinated.",False,708
+kcc-tn-0144,crop_insurance,10.0,"Accurate answer to the specific question, clear Tamil, and provides helpful additional guidance.",False,806
+kcc-tn-0402,kisan_credit_card,10.0,"Comprehensive, accurate, and clear Tamil response covering eligibility, process, documents, and official contact details.",False,970
+kcc-tn-1022,pm_kisan,2.0,Factually incorrect; 24th installment doesn't exist and the date 2026 is hallucinated.,False,758
+kcc-tn-0697,other_scheme,8.0,"Helpful and clear guidance, though it lacks specific subsidy amounts due to missing data.",True,804
+kcc-tn-0355,kisan_credit_card,10.0,"Accurate, comprehensive, and well-structured answer in clear Tamil with specific details and application steps.",False,964
+kcc-tn-0240,farm_machinery,10.0,"Accurate, comprehensive, provides specific subsidy percentages, application steps, official link, and helpful safety warnings in clear Tamil.",False,743
+kcc-tn-0887,pm_kisan,4.0,Contains a major factual error: claims the 24th installment was released in October 2026.,False,750
+kcc-tn-1025,pm_kisan,8.0,"Helpful and clear, but contains a factual error regarding the 24th installment date (Oct 2026).",False,923
+kcc-tn-0453,kisan_credit_card,10.0,"Comprehensive, accurate, and provides clear step-by-step application instructions in professional Tamil.",False,923
+kcc-tn-0906,pm_kisan,10.0,"Accurate, comprehensive, and provides clear step-by-step instructions in correct Tamil with official contact details.",False,667
+kcc-tn-0542,micro_irrigation,10.0,"Accurate, comprehensive, provides clear steps, official links, and necessary security warnings in correct Tamil.",False,724
+kcc-tn-0882,pm_kisan,10.0,"Accurate, comprehensive, and provides clear options (CSC, App, Helpline) in correct Tamil.",False,580
+kcc-tn-0106,crop_insurance,10.0,"Accurate, helpful, and clear Tamil. Correctly explains that premiums are non-refundable and provides necessary next steps.",False,960
+kcc-tn-0925,pm_kisan,6.0,"Correct details, but contains a hallucinated future date (October 30, 2026) for the 24th installment.",False,894
+kcc-tn-0198,crop_insurance,10.0,"Accurate, helpful, provides specific contact details, clear steps, and a necessary security warning in correct Tamil.",False,715
+kcc-tn-0390,kisan_credit_card,10.0,"Accurate, comprehensive, and provides clear step-by-step instructions in professional Tamil.",False,928
+kcc-tn-0956,pm_kisan,3.0,Hallucinated date (Oct 2026) and contradictory info regarding 12th vs 24th installment.,False,771
+kcc-tn-0944,pm_kisan,10.0,"Accurate, helpful, and provides clear step-by-step guidance and contact details in correct Tamil.",False,643
+kcc-tn-0410,kisan_credit_card,10.0,"Accurate, comprehensive, and clear Tamil. Covers loan limits, interest rates, repayment, and security requirements perfectly.",False,690
+kcc-tn-0364,kisan_credit_card,10.0,"Accurate, comprehensive, and provides clear steps and contact details in professional Tamil.",False,813
+kcc-tn-0777,pm_kisan,10.0,"Accurate, comprehensive, and clear Tamil. Covers benefits, eligibility, registration, eKYC, and official contact details.",False,753
+kcc-tn-0734,other_scheme,6.0,"Helpful guidance on where to find info, but fails to provide specific details about actual palm schemes.",False,818
+kcc-tn-0395,kisan_credit_card,10.0,"Comprehensive, accurate, and clear Tamil. Provides specific interest rates, limits, and multiple application methods.",False,1027
+kcc-tn-1060,pm_kisan_maandhan,10.0,"Accurate, comprehensive, and clear Tamil response with correct eligibility, process, and official contact details.",False,646
+kcc-tn-0555,other_scheme,8.0,"Helpful and clear guidance, though it doesn't provide a specific scheme name or percentage.",True,699
+kcc-tn-1068,pm_kisan_maandhan,10.0,"Accurate, comprehensive, and clear Tamil response with correct eligibility, process, and official contact details.",False,777
+kcc-tn-0187,crop_insurance,9.0,"Accurate, helpful, and clear Tamil. Provides specific steps and official contact details for the farmer.",True,755
+kcc-tn-0263,farm_machinery,10.0,"Accurate, specific, provides correct portal link, eligibility details, and clear instructions in Tamil.",False,641
+kcc-tn-0751,other_scheme,8.0,"Helpful and clear guidance, though it doesn't specify the exact subsidy amount or current scheme name.",False,627
+kcc-tn-0582,other_scheme,9.0,"Accurate, clear Tamil, provides actionable steps and official contact numbers for the farmer.",True,621
+kcc-tn-0366,kisan_credit_card,10.0,"Accurate, comprehensive, and provides clear steps and contact details in professional Tamil.",False,816
+kcc-tn-0479,livestock_fisheries,6.0,Generic response; fails to provide specific details or locations of training centers in Villupuram.,False,827
+kcc-tn-0084,crop_insurance,10.0,"Accurate, comprehensive, and provides clear steps and contact details in correct Tamil.",False,716
+kcc-tn-0957,pm_kisan,6.0,"Correct details, but contains a major hallucination: 24th installment date is listed as October 2026.",False,664
+kcc-tn-0078,crop_insurance,10.0,"Accurate, provides specific helpline, website, and clear actionable steps in professional Tamil.",False,716
+kcc-tn-0670,other_scheme,6.0,"Helpful guidance, but fails to list the specific documents requested in the question.",True,792
+kcc-tn-0287,farm_machinery,10.0,"Comprehensive, accurate, provides specific percentages, official link, and clear application steps in correct Tamil.",False,803
+kcc-tn-0115,crop_insurance,10.0,"Accurate, helpful, and provides clear instructions in professional Tamil.",False,562
+kcc-tn-0834,pm_kisan,7.0,"Helpful and clear, but contains a factual error regarding the 24th installment date (Oct 2026).",False,895
+kcc-tn-0047,crop_insurance,10.0,"Accurate, comprehensive, and clear Tamil. Provides specific steps, documents, and official contact details for PMFBY.",False,866
+kcc-tn-0938,pm_kisan,7.0,"Helpful and clear, but contains a factual error regarding the 24th installment date (2026).",False,709
+kcc-tn-0568,other_scheme,5.0,Does not explain what SRI technique is; only provides general application methods without specific subsidy details.,True,669
+kcc-tn-0045,crop_insurance,7.0,"Helpful and clear, but fails to provide the specific amount per acre requested by the user.",True,934
+kcc-tn-0237,farm_machinery,10.0,"Accurate, comprehensive, provides specific documents, correct website, and clear Tamil instructions.",False,810
+kcc-tn-0137,crop_insurance,10.0,"Accurate, comprehensive, and clear Tamil. Covers scheme name, costs, application process, and necessary documents.",True,790
+kcc-tn-0851,pm_kisan,10.0,"Accurate, comprehensive, and provides clear steps and contact details in professional Tamil.",False,710
+kcc-tn-1003,pm_kisan,10.0,"Accurate, helpful, provides clear steps to check status and necessary contact details in correct Tamil.",False,811
+kcc-tn-0604,other_scheme,10.0,"Correctly admits lack of specific info and provides accurate, helpful alternative official contact channels in clear Tamil.",False,651
+kcc-tn-0727,other_scheme,10.0,"Accurate, helpful, and provides multiple official channels for real-time data. Clear Tamil and includes safety warnings.",True,783
+kcc-tn-0218,farm_machinery,10.0,"Accurate, specific, provides correct portal link, eligibility details, and clear instructions in Tamil.",False,734
+kcc-tn-0767,pm_kisan,10.0,"Comprehensive, accurate, and clear Tamil response with all necessary registration and support details.",False,719
+kcc-tn-0463,kisan_credit_card,10.0,"Comprehensive, accurate, and clear Tamil response with specific interest rates, limits, and application steps.",False,900
+kcc-tn-0489,livestock_fisheries,10.0,"Accurate, helpful, provides clear steps and correct contact points in professional Tamil.",False,796
+kcc-tn-0922,pm_kisan,10.0,"Accurate, comprehensive, and provides clear step-by-step instructions in natural Tamil with necessary contact details.",False,807
+kcc-tn-0270,farm_machinery,10.0,"Accurate, comprehensive, provides necessary documents, specific subsidy percentages, and the correct official portal link.",False,765
+kcc-tn-0040,crop_insurance,9.0,"Helpful, accurate, and provides clear steps and official contact details in correct Tamil.",False,787
+kcc-tn-1064,pm_kisan_maandhan,10.0,"Accurate, comprehensive, and clear Tamil. Provides eligibility, benefits, application process, and helpful contact details.",False,812

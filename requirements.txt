@@ -1,0 +1,6 @@
+adaption==0.20.0
+pandas==3.1.2
+pyarrow==26.0.1
+huggingface_hub==2.5.0
+gradio==6.33.0
+pytest==9.2.0

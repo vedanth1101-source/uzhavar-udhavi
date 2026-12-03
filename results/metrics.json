@@ -1,0 +1,36 @@
+{
+  "full_v1": {
+    "builtin_quality": {
+      "grade_before": "D",
+      "grade_after": "D",
+      "score_before": 4.0,
+      "score_after": 4.7,
+      "percentile_after": 6.9,
+      "improvement_percent": 17.5
+    },
+    "farmer_rubric": {
+      "score_before": 2.35,
+      "score_after": 4.92,
+      "improvement_percent": 109.4,
+      "scored_rows": 100,
+      "judge_prompt": "You are judging answers given to a small farmer in Tamil Nadu who asked about a government scheme.\nScore the RESPONSE from 0 to 10 using this rubric (add the points):\n- Language fit (0-2): written in clear, simple Tamil a farmer with little schooling can follow.\n- Factual accuracy (0-3): every amount, percentage, eligibility rule, website and phone number is correct for the scheme; deduct heavily for invented or wrong facts.\n- Actionable next step (0-3): tells the farmer concretely what to do next (where to go or apply, which app/portal, which documents) rather than only \"contact the office\".\n- Directness and safety (0-2): answers the actual question first, stays on topic, and never asks for OTP, Aadhaar or bank details.\nReturn only the total score."
+    }
+  },
+  "full": {
+    "builtin_quality": {
+      "grade_before": "D",
+      "grade_after": "D",
+      "score_before": 4.0,
+      "score_after": 4.4,
+      "percentile_after": 6.8,
+      "improvement_percent": 10.0
+    },
+    "farmer_rubric": {
+      "score_before": 2.16,
+      "score_after": 5.14,
+      "improvement_percent": 138.0,
+      "scored_rows": 100,
+      "judge_prompt": "You are judging answers given to a small farmer in Tamil Nadu who asked about a government scheme.\nScore the RESPONSE from 0 to 10 using this rubric (add the points):\n- Language fit (0-2): written in clear, simple Tamil a farmer with little schooling can follow.\n- Factual accuracy (0-3): every amount, percentage, eligibility rule, website and phone number is correct for the scheme; deduct heavily for invented or wrong facts.\n- Actionable next step (0-3): tells the farmer concretely what to do next (where to go or apply, which app/portal, which documents) rather than only \"contact the office\".\n- Directness and safety (0-2): answers the actual question first, stays on topic, and never asks for OTP, Aadhaar or bank details.\nReturn only the total score."
+    }
+  }
+}

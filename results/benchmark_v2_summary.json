@@ -1,0 +1,23 @@
+{
+  "questions": 38,
+  "judge_model": "glm-5.2",
+  "answer_model": "gemma-4-31b-it",
+  "kcc_original": {
+    "mean_score": 2.82,
+    "fully_grounded_pct": 86.8
+  },
+  "base_model": {
+    "mean_score": 6.79,
+    "fully_grounded_pct": 71.1
+  },
+  "assistant": {
+    "mean_score": 8.82,
+    "fully_grounded_pct": 89.5
+  },
+  "pairwise_vs_base": {
+    "assistant": 33,
+    "base_model": 5
+  },
+  "assistant_win_rate_pct": 86.8,
+  "scheme_routing_accuracy_pct": 78.9
+}

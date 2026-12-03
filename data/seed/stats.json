@@ -1,0 +1,46 @@
+{
+  "tamil_nadu_rows": 44629,
+  "scheme_related_rows": 3502,
+  "scheme_related_share_pct": 7.8,
+  "dropped": {
+    "empty_answer": 15,
+    "mobile_number": 136,
+    "corrupted_text": 114,
+    "directory_lookup": 239,
+    "off_topic": 174
+  },
+  "after_dedup": 1163,
+  "after_cap": 1144,
+  "seed_rows": 1106,
+  "holdout_rows": 38,
+  "seed_by_scheme": {
+    "pm_kisan": 290,
+    "other_scheme": 205,
+    "crop_insurance": 202,
+    "kisan_credit_card": 148,
+    "farm_machinery": 87,
+    "micro_irrigation": 54,
+    "horticulture_subsidy": 37,
+    "solar_pump": 28,
+    "livestock_fisheries": 27,
+    "pm_kisan_maandhan": 23,
+    "soil_health_card": 5
+  },
+  "holdout_by_scheme": {
+    "pm_kisan": 10,
+    "other_scheme": 7,
+    "crop_insurance": 7,
+    "kisan_credit_card": 5,
+    "farm_machinery": 3,
+    "micro_irrigation": 2,
+    "horticulture_subsidy": 1,
+    "solar_pump": 1,
+    "livestock_fisheries": 1,
+    "pm_kisan_maandhan": 1
+  },
+  "seed_with_tamil_question": 689,
+  "years": [
+    2009,
+    2023
+  ]
+}
